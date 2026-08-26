@@ -2,7 +2,6 @@ import React, { useEffect, useRef } from 'react';
 import { View, Text, ScrollView, Pressable, Animated, Alert } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { Avatar } from '@/components/ui/Avatar';
 import { Card } from '@/components/ui/Card';
@@ -108,10 +107,13 @@ export default function ProfileScreen() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
-      {/* Header */}
-      <LinearGradient
-        colors={['#2563eb', '#3b82f6', '#60a5fa']}
-        style={{ paddingTop: insets.top, paddingBottom: 40 }}
+      {/* Header with Arctic Frost blue background */}
+      <View
+        style={{
+          backgroundColor: '#3b82f6',
+          paddingTop: insets.top,
+          paddingBottom: 40,
+        }}
       >
         <Animated.View
           style={{
@@ -153,7 +155,7 @@ export default function ProfileScreen() {
             </Text>
           </View>
         </Animated.View>
-      </LinearGradient>
+      </View>
 
       <ScrollView
         style={{ flex: 1, marginTop: -20 }}
