@@ -11,7 +11,6 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter, Link } from 'expo-router';
-import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { Input } from '@/components/ui/Input';
 import { Button } from '@/components/ui/Button';
@@ -85,10 +84,10 @@ export default function LoginScreen() {
           source={{ uri: 'https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=800' }}
           style={{ height: 220 }}
         >
-          <LinearGradient
-            colors={['rgba(37, 99, 235, 0.85)', 'rgba(37, 99, 235, 0.95)']}
+          <View
             style={{
               flex: 1,
+              backgroundColor: 'rgba(37, 99, 235, 0.9)',
               paddingTop: insets.top + 16,
               paddingHorizontal: 24,
               justifyContent: 'flex-end',
@@ -105,7 +104,7 @@ export default function LoginScreen() {
             <Text style={{ fontSize: 16, color: 'rgba(255,255,255,0.8)', marginTop: 4 }}>
               Sign in to manage your warehouse
             </Text>
-          </LinearGradient>
+          </View>
         </ImageBackground>
 
         <Animated.View
