@@ -10,7 +10,6 @@ import {
 } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { Image } from 'expo-image';
 import { Avatar } from '@/components/ui/Avatar';
@@ -81,10 +80,13 @@ export default function DashboardScreen() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.background }}>
-      {/* Header */}
-      <LinearGradient
-        colors={['#2563eb', '#3b82f6', '#60a5fa']}
-        style={{ paddingTop: insets.top, paddingBottom: 80 }}
+      {/* Header with gradient-like background */}
+      <View
+        style={{
+          backgroundColor: '#2563eb',
+          paddingTop: insets.top,
+          paddingBottom: 80,
+        }}
       >
         <View style={{ paddingHorizontal: 20, paddingTop: 16 }}>
           <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
@@ -113,7 +115,7 @@ export default function DashboardScreen() {
             </Pressable>
           </View>
         </View>
-      </LinearGradient>
+      </View>
 
       <ScrollView
         style={{ flex: 1, marginTop: -60 }}
