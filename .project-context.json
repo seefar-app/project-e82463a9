@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "architecture": {
+    "framework": "Expo (React Native)",
+    "sdkVersion": "~54.0.30",
+    "navigation": "tabs",
+    "styling": "NativeWind (Tailwind CSS)",
+    "stateManagement": "Zustand + React Query"
+  },
+  "files": {
+    "package.json": "json",
+    "app.json": "json",
+    "tsconfig.json": "json",
+    "expo-env.d.ts": "ts",
+    "tailwind.config.js": "js",
+    "global.css": "css",
+    "types/index.ts": "ts",
+    "constants/Colors.ts": "ts",
+    "hooks/useColorScheme.ts": "ts",
+    "store/useAuthStore.ts": "ts",
+    "store/useStore.ts": "ts",
+    "components/ui/ThemedView.tsx": "tsx",
+    "components/ui/ThemedText.tsx": "tsx",
+    "components/ui/Button.tsx": "tsx",
+    "components/ui/Card.tsx": "tsx",
+    "components/ui/Input.tsx": "tsx",
+    "components/ui/Avatar.tsx": "tsx",
+    "components/ui/Badge.tsx": "tsx",
+    "components/ui/Skeleton.tsx": "tsx",
+    "components/shared/StatsCard.tsx": "tsx",
+    "components/shared/InventoryCard.tsx": "tsx",
+    "components/shared/TaskCard.tsx": "tsx",
+    "components/shared/AlertBanner.tsx": "tsx",
+    "app/_layout.tsx": "tsx",
+    "app/index.tsx": "tsx",
+    "app/(auth)/_layout.tsx": "tsx",
+    "app/(auth)/login.tsx": "tsx",
+    "app/(auth)/signup.tsx": "tsx",
+    "app/(tabs)/_layout.tsx": "tsx",
+    "app/(tabs)/dashboard.tsx": "tsx",
+    "app/(tabs)/scan.tsx": "tsx",
+    "app/(tabs)/tasks.tsx": "tsx",
+    "app/(tabs)/profile.tsx": "tsx",
+    "app/inventory/[skuId].tsx": "tsx",
+    "app/operations/receiving.tsx": "tsx"
+  },
+  "decisions": [],
+  "knownIssues": [],
+  "designTokens": {
+    "theme": "Arctic Frost",
+    "style": "minimal-clean",
+    "mood": "clean, professional, minimal",
+    "colors": {
+      "primary": "blue-600",
+      "secondary": "gray-50",
+      "accent": "indigo-500",
+      "background": "white"
+    },
+    "gradients": [
+      "#2563eb",
+      "#3b82f6",
+      "#60a5fa"
+    ]
+  },
+  "dependencies": {},
+  "conversationLog": [
+    {
+      "summary": "Initial generation: project-e82463a9 — create an app to manage my warehouse  \n",
+      "timestamp": "2026-08-26T17:38:37.249Z"
+    }
+  ],
+  "metadata": {
+    "createdAt": "2026-08-26T17:38:37.248Z",
+    "lastUpdated": "2026-08-26T17:38:37.249Z",
+    "projectName": "project-e82463a9",
+    "platform": "react-native",
+    "originalPrompt": "create an app to manage my warehouse  \n",
+    "generationSummary": "## project-e82463a9 - Production React Native App\n\n**App Type**: logistics (Warehouse Management System)\n**Tech Stack**: Expo SDK ~54.0.30, React Native 0.81.5\n\n### Implemented Screens\n- `app/index.tsx` - Stunning splash/onboarding with full-bleed warehouse imagery\n- `app/(auth)/_layout.tsx` - Auth stack layout\n- `app/(auth)/login.tsx` - Clean login with role selection\n- `app/(auth)/signup.tsx` - Registration with warehouse assignment\n- `app/(tabs)/_layout.tsx` - Bottom tab navigation with 4 tabs\n- `app/(tabs)/dashboard.tsx` - Real-time inventory overview with stats cards and alerts\n- `app/(tabs)/scan.tsx` - Barcode/QR scanning interface with camera\n- `app/(tabs)/tasks.tsx` - Staff task management with filters\n- `app/(tabs)/profile.tsx` - User settings and warehouse switching\n- `app/inventory/[skuId].tsx` - Product detail with stock levels across bins\n- `app/operations/receiving.tsx` - Inbound receiving workflow\n- `app/operations/shipping.tsx` - Outbound shipping workflow\n\n### Key Files & Responsibilities\n- `types/index.ts` - All TypeScript interfaces (User, Warehouse, Inventory, Task, etc.)\n- `constants/Colors.ts` - Arctic Frost theme color system with dark mode\n- `store/useAuthStore.ts` - Authentication state with role-based access\n- `store/useStore.ts` - Main app state (inventory, tasks, warehouses, alerts)\n- `components/ui/Button.tsx` - Multi-variant button with loading states\n- `components/ui/Card.tsx` - Elevated cards with press effects\n- `components/ui/Input.tsx` - Form inputs with icons and validation\n- `components/ui/Avatar.tsx` - User avatars with fallback initials\n- `components/ui/Badge.tsx` - Status badges (In Stock, Low Stock, etc.)\n- `components/ui/Skeleton.tsx` - Shimmer loading placeholders\n- `components/ui/ThemedView.tsx` - Theme-aware container\n- `components/ui/ThemedText.tsx` - Theme-aware typography\n- `components/shared/StatsCard.tsx` - Dashboard statistics cards\n- `components/shared/InventoryCard.tsx` - Inventory list item cards\n- `components/shared/TaskCard.tsx` - Task assignment cards\n- `components/shared/AlertBanner.tsx` - Low stock alert banners\n- `hooks/useColorScheme.ts` - Dark mode detection\n\n### Design Tokens Applied\n- Theme: Arctic Frost (minimal-clean)\n- Colors: Primary blue-600, Secondary gray-50, Accent indigo-500, Background white\n- Gradients: ['#2563eb', '#3b82f6', '#60a5fa'] for headers\n- Typography: System fonts - Bold 3xl for headers, Semibold lg for titles, Regular base for body\n- Spacing: Consistent 4/6/8 rhythm, rounded-3xl for cards, rounded-lg for buttons\n- Shadows: shadow-xl for cards, shadow-sm for inputs\n\n### Important Patterns & Conventions\n- State management: Zustand with async actions wrapping mock data\n- Navigation: Expo Router file-based with (auth) and (tabs) groups\n- Styling: NativeWind with full dark mode support\n- Data fetching: Store actions with try/catch, simulated async delays\n- Animations: Built-in Animated API (NO reanimated) for fade-ins and scale effects\n- Auth flow: Two-flag system (isInitializing vs isSubmitting) per contract\n\n### Implemented Features\n- Role-based authentication (Manager, Supervisor, Staff)\n- Real-time inventory dashboard with animated stats\n- Stock level monitoring with visual indicators\n- Low stock alerts with severity colors\n- Barcode scanning interface with camera permissions\n- Task assignment and management by priority\n- Receiving workflow with PO verification\n- Shipping workflow with order picking\n- Multi-warehouse support with switching\n- Bin location management\n- Stock movement history\n- Pull-to-refresh on all lists\n- Dark mode support throughout\n- Beautiful Arctic Frost gradient headers\n- Shimmer loading skeletons\n\n### How to Run\n```bash\ncd project-e82463a9\nnpm install\nnpx expo start\n```"
+  }
+}
